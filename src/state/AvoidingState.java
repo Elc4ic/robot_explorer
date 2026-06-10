@@ -2,8 +2,6 @@ package state;
 
 import controller.RobotController;
 
-import java.util.Set;
-
 public class AvoidingState implements RobotState {
     private boolean isAvoiding = false;
 

@@ -1,10 +1,6 @@
 package state;
 
 import controller.RobotController;
-import finch.Finch;
-
-import java.awt.event.KeyEvent;
-import java.util.Set;
 
 import static java.awt.event.KeyEvent.*;
 import static java.awt.event.KeyEvent.VK_D;
@@ -12,7 +8,6 @@ import static java.awt.event.KeyEvent.VK_D;
 public class ExploringState implements RobotState {
     @Override
     public void handleInput(Integer key, RobotController context) {
-        var finch = context.getFinch();
         switch (key) {
             case VK_A:
                 context.turn("L");

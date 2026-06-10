@@ -1,8 +1,6 @@
 package robot;
 
 import finch.Finch;
-import state.ExploringState;
-import state.RobotState;
 
 public class RobotFinch implements Robot {
     Finch finch = new Finch();

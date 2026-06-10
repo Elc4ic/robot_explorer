@@ -7,7 +7,6 @@ import state.RobotState;
 
 import java.util.ArrayList;
 import java.util.List;
-import java.util.Set;
 
 public class RobotController {
     private final Robot finch;

@@ -1,7 +1,5 @@
 package robot;
 
-import state.RobotState;
-
 public interface Robot {
     int getCompass();
 

@@ -1,9 +1,5 @@
 package robot;
 
-import state.AvoidingState;
-import state.ExploringState;
-import state.RobotState;
-
 import java.util.Objects;
 
 public class RobotTest implements Robot {
